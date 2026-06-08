@@ -1,0 +1,133 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+use App\Models\Offre;
+
+class OffreSeeder extends Seeder
+{
+    public function run(): void
+    {
+        $offres = [
+            [
+                'titre' => 'Developpeur Full Stack',
+                'description' => 'Nous recherchons un developpeur Full Stack passionne pour rejoindre notre equipe technique. Vous participerez au developpement de nos applications web et mobiles.',
+                'missions' => "- Developper des fonctionnalites front-end et back-end\n- Collaborer avec l'equipe de design\n- Maintenir et optimiser les applications existantes\n- Participer aux revues de code",
+                'profil_recherche' => "- Maitrise de PHP/Laravel et JavaScript\n- Experience avec les bases de donnees SQL\n- Esprit d'equipe et autonomie\n- Bonnes capacites de communication",
+                'entreprise_id' => 1,
+                'lieu' => 'Conakry',
+                'type' => 'stage',
+                'domaine' => 'Informatique',
+                'duree' => 6,
+                'remuneration' => 500000,
+                'date_debut' => '2025-07-01',
+                'date_fin' => '2025-12-31',
+                'date_limite' => '2025-06-30',
+                'nombre_postes' => 2,
+                'competences_requises' => json_encode(['PHP', 'Laravel', 'JavaScript', 'Vue.js', 'MySQL']),
+                'niveau_requis' => 'Licence 3',
+                'vues' => 15,
+            ],
+            [
+                'titre' => 'Data Scientist',
+                'description' => 'Stage en analyse de donnees au sein de notre departement innovation. Vous assisterez l\'equipe dans l\'evaluation des projets data.',
+                'missions' => "- Analyser les donnees clients\n- Creer des modeles predictifs\n- Visualiser les resultats\n- Rediger des rapports d'analyse",
+                'profil_recherche' => "- Maitrise de Python et des librairies data\n- Connaissance en machine learning\n- Rigueur analytique\n- Curiosite intellectuelle",
+                'entreprise_id' => 3,
+                'lieu' => 'Conakry',
+                'type' => 'stage',
+                'domaine' => 'Data Science',
+                'duree' => 4,
+                'remuneration' => 700000,
+                'date_debut' => '2025-07-01',
+                'date_fin' => '2025-10-31',
+                'date_limite' => '2025-06-15',
+                'nombre_postes' => 1,
+                'competences_requises' => json_encode(['Python', 'Pandas', 'Scikit-learn', 'TensorFlow', 'SQL']),
+                'niveau_requis' => 'Master 1',
+                'vues' => 8,
+            ],
+            [
+                'titre' => 'Ingenieur Minier Junior',
+                'description' => 'Opportunite de stage dans notre site de Boke. Vous participerez aux operations d\'extraction et d\'analyse geologique.',
+                'missions' => "- Suivi des operations minieres\n- Analyse des echantillons geologiques\n- Rapports de production\n- Optimisation des processus",
+                'profil_recherche' => "- Formation en genie minier ou geologie\n- Resistance aux conditions de terrain\n- Capacite d'analyse\n- Travail d'equipe",
+                'entreprise_id' => 2,
+                'lieu' => 'Boke',
+                'type' => 'stage',
+                'domaine' => 'Mines',
+                'duree' => 6,
+                'remuneration' => 800000,
+                'date_debut' => '2025-07-01',
+                'date_fin' => '2025-12-31',
+                'date_limite' => '2025-06-20',
+                'nombre_postes' => 3,
+                'competences_requises' => json_encode(['Geologie', 'SIG', 'AutoCAD', 'Analyse de donnees']),
+                'niveau_requis' => 'Licence 3',
+                'vues' => 12,
+            ],
+            [
+                'titre' => 'Analyste Financier',
+                'description' => 'Stage en analyse financiere au sein de notre departement finance. Vous assisterez l\'equipe dans l\'evaluation des projets d\'investissement.',
+                'missions' => "- Analyse financiere des projets\n- Elaboration des tableaux de bord\n- Recherche sectorielle\n- Support aux equipes de credit",
+                'profil_recherche' => "- Formation en finance ou comptabilite\n- Maitrise d'Excel et des outils d'analyse\n- Rigueur et confidentialite\n- Sens des relations humaines",
+                'entreprise_id' => 4,
+                'lieu' => 'Conakry',
+                'type' => 'stage',
+                'domaine' => 'Finance',
+                'duree' => 3,
+                'remuneration' => 600000,
+                'date_debut' => '2025-07-01',
+                'date_fin' => '2025-09-30',
+                'date_limite' => '2025-06-25',
+                'nombre_postes' => 2,
+                'competences_requises' => json_encode(['Excel', 'Analyse financiere', 'Comptabilite', 'PowerBI']),
+                'niveau_requis' => 'Licence 3',
+                'vues' => 8,
+            ],
+            [
+                'titre' => 'Cybersecurity Analyst',
+                'description' => 'Stage en cybersecurite pour proteger nos infrastructures reseaux et detecter les menaces.',
+                'missions' => "- Surveillance des intrusions\n- Analyse des vulnerabilites\n- Mise en place de politiques de securite\n- Tests de penetration",
+                'profil_recherche' => "- Connaissances en reseaux et securite\n- Certifications CEH ou equivalents (un plus)\n- Reactivite et proactivite\n- Ethique professionnelle",
+                'entreprise_id' => 3,
+                'lieu' => 'Conakry',
+                'type' => 'stage',
+                'domaine' => 'Cybersecurite',
+                'duree' => 6,
+                'remuneration' => 750000,
+                'date_debut' => '2025-08-01',
+                'date_fin' => '2026-01-31',
+                'date_limite' => '2025-07-15',
+                'nombre_postes' => 1,
+                'competences_requises' => json_encode(['Wireshark', 'Kali Linux', 'SIEM', 'Cryptographie']),
+                'niveau_requis' => 'Master 1',
+                'vues' => 5,
+            ],
+            [
+                'titre' => 'Agronome Assistant',
+                'description' => 'Stage en agronomie et transformation agro-industrielle. Vous participerez aux projets de modernisation agricole.',
+                'missions' => "- Suivi des cultures\n- Analyse des sols\n- Optimisation des rendements\n- Coordination avec les cooperatives",
+                'profil_recherche' => "- Formation en agronomie\n- Connaissance des techniques modernes\n- Resistance physique\n- Travail sur le terrain",
+                'entreprise_id' => 5,
+                'lieu' => 'Kindia',
+                'type' => 'stage',
+                'domaine' => 'Agriculture',
+                'duree' => 6,
+                'remuneration' => 450000,
+                'date_debut' => '2025-07-01',
+                'date_fin' => '2025-12-31',
+                'date_limite' => '2025-06-15',
+                'nombre_postes' => 2,
+                'competences_requises' => json_encode(['Agronomie', 'SIG', 'Excel', 'Gestion de projet']),
+                'niveau_requis' => 'Licence 3',
+                'vues' => 3,
+            ],
+        ];
+
+        foreach ($offres as $offre) {
+            Offre::create($offre);
+        }
+    }
+}
